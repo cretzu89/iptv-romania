@@ -25,6 +25,8 @@ https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8
 https://livestream.a3sv.ro/master.m3u8
 #EXTINF:-1 tvg-id="AntenaMonden.ro" tvg-name="RO - Antena Monden", Antena Monden
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
+#EXTINF:-1 tvg-id="ArdealTv.ro" tvg-name="RO - Ardeal Tv", Ardeal Tv
+https://kick.n4ri.xyz/ardealtv/index.m3u8
 #EXTINF:-1 tvg-id="ArgesTv.ro" tvg-name="RO - Arges Tv", Arges Tv
 https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
 #EXTINF:-1 tvg-id="AsTv.ro" tvg-name="RO - As Tv", As Tv
@@ -125,6 +127,8 @@ https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8
 https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8
 #EXTINF:-1 tvg-id="KapitalTv.ro" tvg-name="RO - Kapital Tv", Kapital Tv
 http://mediafilmcenter.go.ro:50935/ktv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="KapitalTv.ro" tvg-name="RO - Kapital Tv", Kapital Tv
+https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="KissTv.ro" tvg-name="RO - Kiss Tv", Kiss Tv
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="LightChannel.ro" tvg-name="RO - Light Channel", Light Channel
@@ -269,6 +273,8 @@ https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TvrTimisoara.ro" tvg-name="RO - Tvr Timisoara", Tvr Timisoara
 https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AgroTv(MD).ro" tvg-name="RO - Agro Tv (MD)", Agro Tv (MD)
+https://live.agrotv.md/hls/agrotv/index.m3u8
 #EXTINF:-1 tvg-id="BusuiocTv(MD).ro" tvg-name="RO - Busuioc Tv (MD)", Busuioc Tv (MD)
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="HitFm(MD).ro" tvg-name="RO - Hit Fm (MD)", Hit Fm (MD)
